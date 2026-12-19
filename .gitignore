@@ -22,3 +22,9 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+/dist/
+/lint-errors*.txt
+/tsc-errors.*
+/tsc_errors.txt
+/errors.txt

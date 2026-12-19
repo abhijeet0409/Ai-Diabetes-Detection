@@ -152,3 +152,9 @@ src/
 ## 👨‍💻 Author
 
 - Made by Abhijeet Sharma
+
+## Build and deployment
+
+From the repository root, use `npm ci` and `npm run build`. Netlify builds and publishes `dist/`; that generated directory and local lint reports are intentionally not tracked.
+
+This is a software demonstration, not a clinical tool. Do not use its output to diagnose diabetes or make treatment decisions.
